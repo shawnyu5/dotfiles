@@ -40,6 +40,7 @@ local ensure_installed = {
 	-- "ocamlformat",
 	"cpptools",
 	"terraform-ls",
+	"tofu-ls",
 	"tflint",
 	"actionlint",
 	"gh-actions-language-server",

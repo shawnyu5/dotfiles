@@ -401,7 +401,7 @@ local pluginSpec = {
 				-- you can call require("blink.pairs.mappings").enable()
 				-- and require("blink.pairs.mappings").disable()
 				-- to enable/disable mappings at runtime
-				enabled = false,
+				enabled = true,
 				cmdline = false,
 			},
 			highlights = {
