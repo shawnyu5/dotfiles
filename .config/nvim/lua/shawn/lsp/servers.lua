@@ -167,6 +167,7 @@ local servers = {
 			"hcl",
 		},
 	},
+	tofu_ls = {},
 	tflint = {
 		root_dir = vim.fs.root(0, { ".terraform", ".tflint.hcl" }),
 		-- root_dir = lsp_utils.root_pattern(".terraform", ".tflint.hcl"),
