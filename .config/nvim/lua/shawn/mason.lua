@@ -49,6 +49,8 @@ local ensure_installed = {
 	-- "ltex-ls-plus",
 	"harper-ls",
 	"tsp-server",
+	"regal",
+	"biome",
 }
 
 mason.setup()
