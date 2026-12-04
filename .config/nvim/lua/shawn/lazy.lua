@@ -69,7 +69,16 @@ local pluginSpec = {
 		ft = "lua",
 	},
 
-	{ "tpope/vim-fugitive" },
+	{
+		"tpope/vim-fugitive",
+		config = function()
+			vim.api.nvim_create_user_command("Gpull", function()
+				vim.cmd("Git pull --rebase")
+			end, {
+				desc = "Git pull with rebase",
+			})
+		end,
+	},
 	{
 		"mfussenegger/nvim-ansible",
 	},

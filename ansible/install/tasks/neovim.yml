@@ -15,6 +15,7 @@
     state: latest
 
 - name: Install tree-sitter-cli using package manager
+  ignore_errors: true
   become: "{{ install_package_become }}"
   register: tree_sitter_cli_pkg
   ansible.builtin.package:
@@ -83,5 +84,12 @@
   ansible.builtin.file:
     src: "{{ personal_dir }}/.clang-format"
     dest: "{{ ansible_env.HOME }}/.clang-format"
+    state: link
+    force: true
+
+- name: Link biome config
+  ansible.builtin.file:
+    src: "{{ personal_dir }}/.config/biome"
+    dest: "{{ ansible_env.HOME }}/.config/biome"
     state: link
     force: true
