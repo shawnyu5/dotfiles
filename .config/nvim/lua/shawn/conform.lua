@@ -16,14 +16,14 @@ conform.setup({
 	end,
 
 	formatters_by_ft = {
-		markdown = { "prettierd" },
+		markdown = { "biome" },
 		lua = { "stylua" },
 		-- Conform will run multiple formatters sequentially
 		python = { "ruff" },
-		yaml = { "yamlfmt", "prettierd" },
-		["yaml.ansible"] = { "yamlfmt", "prettierd" },
+		yaml = { "yamlfmt", "biome" },
+		["yaml.ansible"] = { "yamlfmt", "biome" },
 		-- Use a sub-list to run only the first available formatter
-		javascript = { "prettierd", "prettier", stop_after_first = true },
+		javascript = { "biome", stop_after_first = true },
 		swift = { "swiftformat" },
 		terraform = { "tflint" },
 	},
