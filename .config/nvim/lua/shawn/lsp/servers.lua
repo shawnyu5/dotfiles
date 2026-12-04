@@ -201,6 +201,7 @@ local servers = {
 		},
 	},
 	tsp_server = {},
+	regal = {},
 }
 
 local capabilities = vim.lsp.protocol.make_client_capabilities()
